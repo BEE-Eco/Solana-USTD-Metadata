@@ -1,0 +1,20 @@
+{
+  "name": "BEE ECO",
+  "timestamp": "2026-12-03T20:55:16.029Z",
+  "version": {
+    "major": 1,
+    "minor": 0,
+    "patch": 0
+  },
+  "logoURI": "https://static.wixstatic.com/media/227646_5b1c666691cc4a5992b1112979418d97~mv2.png",
+  "tokens": [
+    {
+      "chainId": 56,
+      "address": "0x87da289e80a5c6b03a427e2e43dbdeeb35c81d9f",
+      "name": "BEE Eco",
+      "symbol": "BEECO",
+      "decimals": 18,
+      "logoURI": "https://static.wixstatic.com/media/227646_5b1c666691cc4a5992b1112979418d97~mv2.png"
+    }
+  ]
+}
